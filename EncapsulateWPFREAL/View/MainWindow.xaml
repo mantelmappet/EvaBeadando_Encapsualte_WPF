@@ -1,0 +1,108 @@
+﻿<Window x:Class="EncapsulateWPFREAL.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:EncapsulateWPFREAL.ViewModel"
+        mc:Ignorable="d"
+        Title="Encapsulate Game" Height="600" Width="800">
+
+    <Window.InputBindings>
+        <KeyBinding Key="K" Command="{Binding ToggleStateCommand}" />
+    </Window.InputBindings>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Menu Grid.Row="0">
+            <MenuItem Header="Fájl">
+                <MenuItem Header="Új játék" Command="{Binding NewGameCommand}" />
+                <Separator />
+                <MenuItem Header="Játék betöltése..." Command="{Binding LoadGameCommand}" />
+                <MenuItem Header="Játék mentése..." Command="{Binding SaveGameCommand}" />
+                <Separator />
+                <MenuItem Header="Kilépés" Command="{Binding ExitCommand}" />
+            </MenuItem>
+            <MenuItem Header="Méret">
+                <MenuItem Header="Kicsi (6x6)" IsCheckable="True" IsChecked="{Binding IsGameSmall}" Command="{Binding NewGameCommand}" />
+                <MenuItem Header="Közepes (8x8)" IsCheckable="True" IsChecked="{Binding IsGameMedium}" Command="{Binding NewGameCommand}" />
+                <MenuItem Header="Nagy (10x10)" IsCheckable="True" IsChecked="{Binding IsGameBig}" Command="{Binding NewGameCommand}" />
+            </MenuItem>
+        </Menu>
+
+        <ItemsControl Grid.Row="1" ItemsSource="{Binding Fields}">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <UniformGrid Rows="{Binding GridSize}" Columns="{Binding GridSize}" />
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Button Command="{Binding StepCommand}"
+                            CommandParameter="{Binding Tag}"
+                            Focusable="False"
+                            Background="{Binding BackgroundColorHex}">
+
+                       
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="MouseEnter">
+                                <i:InvokeCommandAction Command="{Binding MouseEnterCommand}"
+                                               CommandParameter="{Binding Tag}" />
+                            </i:EventTrigger>
+                            <i:EventTrigger EventName="MouseLeave">
+                                <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"
+                                               CommandParameter="{Binding Tag}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border x:Name="ButtonBorder"
+                                        Background="{TemplateBinding Background}"
+                                        BorderBrush="{TemplateBinding BorderBrush}"
+                                        BorderThickness="{TemplateBinding BorderThickness}">
+                                    <ContentPresenter HorizontalAlignment="Center"
+                                                      VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+
+                        <Button.ToolTip>
+                            <TextBlock Text="{Binding Tag, StringFormat='R:{0}, C:{1}'}" />
+                        </Button.ToolTip>
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="BorderBrush" Value="DarkGray"/>
+                            </Style>
+                        </Button.Style>
+                    </Button>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+        <StatusBar Grid.Row="2">
+            <StatusBarItem>
+                <TextBlock Text="Piros játékos pontszáma: " />
+            </StatusBarItem>
+            <StatusBarItem>
+                <TextBlock Text="{Binding RedPlayerScore}" />
+            </StatusBarItem>
+            <Separator />
+            <StatusBarItem>
+                <TextBlock Text="Kék játékos pontszáma: " />
+            </StatusBarItem>
+            <StatusBarItem>
+                <TextBlock Text="{Binding BluePlayerScore}" />
+            </StatusBarItem>
+            <Separator />
+            <StatusBarItem />
+        </StatusBar>
+    </Grid>
+</Window>

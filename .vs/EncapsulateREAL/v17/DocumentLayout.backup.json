@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0FAEABFB-1FF3-4EEF-9D53-5174B6B03B27}|EncapsulateWPFREAL\\EncapsulateWPFREAL.csproj|c:\\users\\user\\source\\repos\\encapsulatereal\\encapsulatewpfreal\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FAEABFB-1FF3-4EEF-9D53-5174B6B03B27}|EncapsulateWPFREAL\\EncapsulateWPFREAL.csproj|solutionrelative:encapsulatewpfreal\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FAEABFB-1FF3-4EEF-9D53-5174B6B03B27}|EncapsulateWPFREAL\\EncapsulateWPFREAL.csproj|c:\\users\\user\\source\\repos\\encapsulatereal\\encapsulatewpfreal\\viewmodel\\encapsulateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FAEABFB-1FF3-4EEF-9D53-5174B6B03B27}|EncapsulateWPFREAL\\EncapsulateWPFREAL.csproj|solutionrelative:encapsulatewpfreal\\viewmodel\\encapsulateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A1D35-63BE-724D-4003-8421ECC90C34}|Encaplsulate\\Encaplsulate.csproj|c:\\users\\user\\source\\repos\\encapsulatereal\\encaplsulate\\model\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A1D35-63BE-724D-4003-8421ECC90C34}|Encaplsulate\\Encaplsulate.csproj|solutionrelative:encaplsulate\\model\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E376E806-29F5-4CE6-B1E7-F2AB325DDEE6}|Encapsualte.Test\\Encapsualte.Test.csproj|c:\\users\\user\\source\\repos\\encapsulatereal\\encapsualte.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E376E806-29F5-4CE6-B1E7-F2AB325DDEE6}|Encapsualte.Test\\Encapsualte.Test.csproj|solutionrelative:encapsualte.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\Encapsualte.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Encapsualte.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\Encapsualte.Test\\UnitTest1.cs",
+              "RelativeToolTip": "Encapsualte.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAuwFUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:45:27.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\Encaplsulate\\Model\\Model.cs",
+              "RelativeDocumentMoniker": "Encaplsulate\\Model\\Model.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\Encaplsulate\\Model\\Model.cs",
+              "RelativeToolTip": "Encaplsulate\\Model\\Model.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAswD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:15:24.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EncapsulateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\EncapsulateWPFREAL\\ViewModel\\EncapsulateViewModel.cs",
+              "RelativeDocumentMoniker": "EncapsulateWPFREAL\\ViewModel\\EncapsulateViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\EncapsulateWPFREAL\\ViewModel\\EncapsulateViewModel.cs",
+              "RelativeToolTip": "EncapsulateWPFREAL\\ViewModel\\EncapsulateViewModel.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAQwKAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:10:20.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\EncapsulateWPFREAL\\App.xaml.cs",
+              "RelativeDocumentMoniker": "EncapsulateWPFREAL\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\EncapsulateREAL\\EncapsulateWPFREAL\\App.xaml.cs",
+              "RelativeToolTip": "EncapsulateWPFREAL\\App.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T22:50:45.502Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\bin\Debug\net8.0\Encaplsulate.exe
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\bin\Debug\net8.0\Encaplsulate.deps.json
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\bin\Debug\net8.0\Encaplsulate.runtimeconfig.json
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\bin\Debug\net8.0\Encaplsulate.dll
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\bin\Debug\net8.0\Encaplsulate.pdb
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.AssemblyInfo.cs
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.sourcelink.json
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.dll
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\refint\Encaplsulate.dll
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.pdb
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\Encaplsulate.genruntimeconfig.cache
+C:\Users\User\source\repos\EncapsulateREAL\Encaplsulate\obj\Debug\net8.0\ref\Encaplsulate.dll
